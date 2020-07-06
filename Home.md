@@ -1,5 +1,6 @@
-# Virtual Company II - 2020 Let's Go Application
-![](https://www.tutorialswebsite.com/wp-content/uploads/2018/01/codeigniter-interview-question-answer.jpg)
+
+# Virtual Company II - 2020 LMS Application
+![](https://1.bp.blogspot.com/-KtiN4NOsJik/XnNVY300NzI/AAAAAAAAAC4/JeXjaknf5d4-rB_EyisOVDpaR6XrFrwmgCNcBGAsYHQ/s1600/laravel-8.jpg)
 
 # Documentations
 
